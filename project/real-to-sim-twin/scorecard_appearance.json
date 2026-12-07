@@ -1,0 +1,98 @@
+{
+  "heldout_frames": [
+    "f00111.jpg",
+    "f00222.jpg",
+    "f00346.jpg",
+    "f00458.jpg",
+    "f00572.jpg",
+    "f00687.jpg",
+    "f00803.jpg",
+    "f00919.jpg",
+    "f01046.jpg",
+    "f01160.jpg",
+    "f01268.jpg",
+    "f01392.jpg",
+    "f01502.jpg",
+    "f01620.jpg"
+  ],
+  "heldout_excluded": [],
+  "splat": {
+    "psnr_db": 22.934926527244567,
+    "lpips": 0.1474238596856594
+  },
+  "mesh": {
+    "psnr_db": 12.944925021459051,
+    "lpips": 0.3175595636878695
+  },
+  "mesh_gain_matched": {
+    "psnr_db": 16.505618138564017,
+    "lpips": 0.31824711710214615,
+    "gain_median": 0.5905714938918885
+  },
+  "splat_training": {
+    "frames": [
+      "f00004.jpg",
+      "f00131.jpg",
+      "f00248.jpg",
+      "f00377.jpg",
+      "f00498.jpg",
+      "f00627.jpg",
+      "f00745.jpg",
+      "f00868.jpg",
+      "f00994.jpg",
+      "f01128.jpg",
+      "f01244.jpg",
+      "f01366.jpg",
+      "f01488.jpg",
+      "f01606.jpg"
+    ],
+    "psnr_db": 22.45482181846293,
+    "lpips": 0.1311830042728356
+  },
+  "second_light": {
+    "psnr_db": 11.035801854366072,
+    "lpips": 0.39722785353660583,
+    "ambient": 1.1207544962819778,
+    "lamp_strength": 0.0,
+    "lamp_m": [
+      0.756,
+      0.93,
+      0.533
+    ],
+    "photo": "second_light.jpg"
+  },
+  "metallic": {
+    "source": "set to 0",
+    "baked_mean": 0.3991820064245486,
+    "reason": "physical.json names no materials, so the object is treated as non-metal"
+  },
+  "renderer": "nvdiffrast 0.4.0 (NVIDIA Source Code License, non-commercial)",
+  "lpips_net": "alex",
+  "refined": {
+    "mesh": {
+      "psnr_db": 15.370154321769034,
+      "lpips": 0.28472194394895006
+    },
+    "mesh_matched": {
+      "psnr_db": 17.759721424978746,
+      "lpips": 0.2778121775814465,
+      "gain_median": 0.6410090444080931
+    },
+    "relit": {
+      "psnr_db": 18.133984148746674,
+      "lpips": 0.25773417417492184,
+      "stage4b_base_color_matched": {
+        "psnr_db": 17.96670090739532,
+        "lpips": 0.275594311101096
+      },
+      "source": "from stage 4b (stage4b/refine.json): rendered there under the light it fitted to the training frames, not measured again here; compare it with stage4b_base_color_matched, which stage 4b scored with the same renderer"
+    },
+    "second_light": {
+      "psnr_db": 14.486229128995378,
+      "lpips": 0.38998448848724365,
+      "ambient": 1.0014144052130325,
+      "lamp_strength": 0.0
+    },
+    "mesh_uv_sha256": "ffb01cbf61e943b6167dbce79dca148c6dbfd12f95454667182392df523d37f1"
+  }
+}

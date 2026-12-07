@@ -1,0 +1,52 @@
+{
+  "mass_kg": {
+    "measured": 0.402,
+    "asset": 0.4020000100135803,
+    "simulator": 0.4020000100135803
+  },
+  "dims_mm": {
+    "measured": [
+      50.8,
+      137.2,
+      210.2
+    ],
+    "mesh": [
+      58.00089365611191,
+      140.839949971645,
+      209.69340812130116
+    ],
+    "off_pct": [
+      14.174987512031322,
+      2.6530247606742163,
+      -0.24100469966642502
+    ]
+  },
+  "scale_source": "board",
+  "slide_angle_deg": {
+    "real": 18.6,
+    "real_readings": [
+      22.0,
+      16.0,
+      19.0,
+      18.0,
+      18.0
+    ],
+    "real_spread": 2.1908902300206647,
+    "atan_mu": 18.623184796999414,
+    "sim": 19.0,
+    "sim_step": 1.0,
+    "sim_criterion": "more than 5 mm along the ramp in 1 s"
+  },
+  "drop": {
+    "rest": true,
+    "final_speed_m_s": 0.0008361533720303217,
+    "final_spin_rad_s": 4.6737415476408875e-05,
+    "tilt_deg": 0.12699707425558257,
+    "drop_m": 0.05,
+    "com_z_m": 0.10478153064881805
+  },
+  "mu_static": 0.3369877234698885,
+  "mass_model": "uniform",
+  "solver": "Newton 1.7.0, XPBD, 10 iterations, dt 1/600 s",
+  "assumed": false
+}
